@@ -1,0 +1,6 @@
+{
+  "name": "MinLish",
+  "description": "Ứng dụng hỗ trợ học từ vựng tiếng Anh bằng Flashcard, Spaced Repetition (SM-2) và AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
